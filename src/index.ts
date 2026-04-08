@@ -21,7 +21,7 @@ app.get("/get-data", (req: Request, res: Response) => {
 
   db.query(query, (err: any, results: any) => {
     if (err) {
-      console.error(" Error fetching data:", err.message);
+      console.error(" Error fetching the data:", err.message);
 
       return res.status(500).json({
         error: "Database error",
