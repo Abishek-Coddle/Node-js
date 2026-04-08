@@ -17,7 +17,7 @@ app.get("/myName", (req: Request, res: Response) => {
 
 
 app.get("/get-data", (req: Request, res: Response) => {
-  const query = "SELECT * FROM student";
+  const query = "select * from student";
 
   db.query(query, (err: any, results: any) => {
     if (err) {
@@ -36,9 +36,7 @@ app.get("/get-data", (req: Request, res: Response) => {
   });
 });
 
-/**
- * Start server
- */
+
 app.listen(PORT, () => {
   console.log(`🚀 Server running at http://localhost:${PORT}`);
 });
